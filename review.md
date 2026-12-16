@@ -15,9 +15,11 @@ No. In the [earlier note](https://github.com/SteveAltes/random-cluster-chains/bl
 ### A single effective edge cannot remember an interior mark
 
 Correct. The scalar effective edge alone is insufficient. Formula (3) in the paper keeps three further quantities, with a separate correction for the two port components reaching the target in distinct clusters. For a direct check take the two-edge path $u$ to $m$ to $v$, both activities one and $q=1/2$. The four unnormalized weights are $1/8,1/4,1/4,1/2$. With port $uv$ and target consisting of both port vertices, we obtain
+
 $$
 a=b=2/5,\quad E=\rho=4/5,\quad t=2/35.
 $$
+
 The actual hit probability is $8/9$. Omitting the correction loses $t/(1+\rho)=2/63$, giving $6/7$. In a deliberate mutation of the calculation, omitting the two-hit correction still gave nonnegative coefficient tables for the altered inequalities. A successful sign test alone would therefore be misleading. The second implementation starts with the five actual boundary-state formulas rather than the replacement score. It matches the original unmutated calculation. See [audit.py](audit.py).
 
 ### The extreme rays need not correspond to physical probability distributions

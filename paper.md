@@ -13,9 +13,11 @@ This does not resolve [Çiçeksiz and Ravichandran, Conjecture 6.3](https://arxi
 ## Statement
 
 For a finite graph with edge activities $z_e>0$ put
+
 $$
 w(A)=q^{k(A)}\prod_{e\in A}z_e,\qquad Z=\sum_{A\subseteq E} w(A).
 $$
+
 The count $k$ includes isolated vertices. Write $I_{ab}$ for the indicator that $a,b$ belong to one open component. Tests may coincide, share vertices or be constant. Edges may be omitted, equivalently assigned weight zero. Loops can be ignored and parallel edges combined by replacing their weights by $\prod_e(1+z_e)-1$.
 
 Call a graph **admissible** if it has a finite tree of vertex bags with the following properties.
@@ -27,13 +29,17 @@ Call a graph **admissible** if it has a finite tree of vertex bags with the foll
 No requirement is made that any particular edge in a bag be present. For example, if each node of a tree is replaced by two vertices, use a bag for each node pair and a bag on the four vertices of each tree edge, subdividing the original tree. All edges inside a pair and between adjacent pairs are permitted. Such graphs can contain arbitrarily many copies of the complete graph on four vertices.
 
 **Theorem 1.** On every admissible graph, for all positive edge activities and $0\lt q\lt 1$, let $X_i=I_{a_i b_i}$ be any finite list of tests. Let $B_i$ be independent Bernoulli variables with the same individual means as $X_i$. Then
+
 $$
 \mathbb E f(X_1,\ldots,X_s)\ \ge\ \mathbb E f(B_1,\ldots,B_s)
 $$
+
 for every supermodular function on the Boolean cube, meaning every mixed second difference in distinct coordinates is nonnegative. In particular,
+
 $$
 Z Z_{FH}-Z_F Z_H\ge 0
 $$
+
 for **any** tests $F,H$, where $Z_F=\sum_A w(A)F(A)$. The probability of simultaneous success of all tests is at least the product of their probabilities, and similarly for simultaneous failure.
 
 **Theorem 2 (terminal shortcuts, conditional on the cited incident-edge lemma).** Fix a list of tests on any graph for which the supermodular comparison in Theorem 1 holds for that list at the given weights. Add any number of edges with arbitrary positive activities, provided that each new edge has at least one endpoint in common with each tested pair of distinct vertices, even if initially disconnected. The comparison still holds for the original list.
@@ -53,64 +59,84 @@ The three-terminal inequality, the parallel and series comparisons, and the supe
 A **port** is a pair of distinct vertices $u,v$. Wiring it means identifying the two vertices, keeping every edge, including any loops. A network attached to the rest only at this port is equivalent for exterior events to one edge. To see this, divide its free weights by the weight of the configurations with $u,v$ separate. Denote the resulting mass of the linked states by $\rho$. Gluing two networks at two vertices reduces the component count by two unless both sides link the port, in which case it reduces it by one. Thus, apart from a common factor, the product of the two free laws is tilted by a factor $q$ if both link the port and by one otherwise. This proves the replacement rule with activity $q\rho$.
 
 Fix a marked vertex $m$ in this network, possibly $u$ or $v$. In the same normalization write $a,b$ for the masses where the port is separate and $m$ reaches just $u$, just $v$, respectively. Write $E$ for the mass where all three are connected. Put
+
 $$
 \kappa=1-q,\quad H=a+b,\quad
 t=\frac{\kappa(E-\rho H)}{1+q\rho},\quad A=a-t,\quad B=b-t.
 $$
+
 Our invariant is
+
 $$
 A,B,t\ge0,\qquad \kappa AB\ge t^2. \qquad (1)
 $$
 
+
 Let $\Delta$ denote wired probability minus free probability and let $U$ be the event that $m$ reaches at least one port vertex. The free probabilities of $I_{mu},I_{mv},U$ are $(a+E)/(1+\rho),(b+E)/(1+\rho),(H+E)/(1+\rho)$ respectively. After wiring all three become $(H+qE)/(1+q\rho)$. Subtraction gives
+
 $$
 (1+\rho)\big(\Delta I_{mu},\Delta I_{mv},-\Delta U\big)=(B,A,t). \qquad (2)
 $$
+
 For a port vertex as mark the triple $(A,B,t)$ is $(1,0,0)$ or $(0,1,0)$. Attaching an unmarked parallel network at the port does not change the triple: if its relative linked mass is $r$, then $a,b$ are unchanged, $\rho'=\rho+r+q\rho r$ and $E'=(1+qr)E+rH$. Substitution proves the assertion.
 
 ### A replacement rule that remembers the mark
 
 In the graph with the network replaced by its effective edge, fix an exterior target set $T$, possibly containing port vertices. Let $L,R$ mean that $u,v$, respectively, reach $T$. Write $J$ for both hitting $T$ in **distinct** components. Then the probability of the original mark hitting $T$ equals the expectation in the replacement graph of the score
+
 $$
 A\thinspace 1_L+B\thinspace 1_R+\frac{1+\kappa}{\kappa}t\thinspace 1_{L\cup R}+t\thinspace 1_J. \qquad (3)
 $$
+
 For a singleton target $J$ is impossible. The last term is essential for two targets.
 
 For verification, condition on the exterior edges before adding the replacement edge. If the port is already linked, the total normalized weight is $1+q\rho$ and the favorable weight on a hit is $H+qE$. If separate, the total is $1+\rho$ and the favorable weights for neither, left only, right only, both hitting are $0,a+E,b+E,H+E$. For example, for both hitting the score sum is
+
 $$
 (1+\rho)(H+qt/\kappa)+t=H+E.
 $$
+
 For left only it is $(1+\rho)a+\rho b+(1+q\rho)t/\kappa=a+E$, and the other side is symmetric. This proves (3) including under any prior exterior identifications.
 
 The cone (1) is convex: it means the symmetric matrix with diagonal $A,B$ and off-diagonal $t/\sqrt{\kappa}$ is positive semidefinite and $t\ge0$. It is generated by the rays
+
 $$
 (A,B,t)=(x^2,\kappa,\kappa x),\qquad x\ge0,
 $$
+
 and $(1,0,0)$. In fact if $B>0$, use $B/\kappa$ times the ray with $x=t/B$, and put the remainder on the first axis. That axis is also obtained by dividing by $x^2$ and taking a limit.
 
 ## Finite transport certificate
 
 Take a core with vertices $0,1,2,3$, output port $01$, and five possible edges
+
 $$
 02,\ 03,\ 12,\ 13,\ 23 \quad\text{of weights}\quad a,b,c,d,e.
 $$
+
 These letters now denote local activity variables. A direct output edge is unnecessary by parallel invariance. Let $S=(i,j)$ be an input port, either $(2,3)$ or $(0,2)$ up to relabeling. Its effective edge is included among the five edges. Other parallel edges may be combined first. The mark comes from the input, whose triple satisfies (1). A bare core mark can be placed on a dummy input as a port endpoint.
 
 **Lemma 1.** The output triple satisfies (1). Also, wiring $01$ cannot lower the connection probability of the opposite pair $23$ in the bare core.
 
 **Proof.** For an input ray and target $T$ the score in (3) is
+
 $$
 s_T=x^2\thinspace 1_L+(1-q)\thinspace 1_R+(2-q)x\thinspace 1_{L\cup R}+(1-q)x\thinspace 1_J.
 $$
+
 For each subset of the five edges form its free and wired partitions. In each partition use weight $q^{k-1}$ times the selected activities, removing a common $q$ separately from each partition sum. Write $Z_f,Z_w$ for these sums and $N_f(T),N_w(T)$ for the sums with the score inserted. Define
+
 $$
 D_T=Z_f N_w(T)-Z_w N_f(T),\quad
 F=D_{\lbrace 0\rbrace},\quad G=D_{\lbrace 1\rbrace},\quad U=D_{\lbrace 0,1\rbrace}.
 $$
+
 Here $U$ denotes a signed polynomial, not an event. All three differences have the same positive denominator $Z_fZ_w$. By (2) the required tests are precisely
+
 $$
 F\ge0,\qquad G\ge0,\qquad -U\ge0,\qquad (1-q)FG-U^2\ge0. \qquad (4)
 $$
+
 For fixed effective weights the three differences are linear in the input triple. Thus convexity and the ray limit suffice even if a formal ray is not itself the law of a network at those weights.
 
 Here is the finite part of the proof. For each polynomial $P$ in (4), substitute $q=r/(1+r)$ and multiply by $(1+r)^{14}$. This is a polynomial: a free state has $k-1\le3$, a wired state $k-1\le2$, and each score has degree at most one in $q$. Thus each difference has degree at most six and the determinant degree at most thirteen. The following are counts of nonzero monomials in $a,b,c,d,e,x,r$ after collecting identical terms. **Every nonzero coefficient is positive.**
@@ -139,9 +165,11 @@ We will prove two statements for a rooted network: (i) each mark gives (1) at th
 For networks in parallel at a port, (i) follows by retaining only the marked branch and using parallel invariance. If both marks are in one branch, the others are effective edges. An effective edge makes the exterior law a mixture of free and wired laws, so (ii) for that branch still applies when wiring the port. A query touching the port is covered by (2).
 
 For interior marks in different branches, combine all unmarked branches into the first branch. Replace the second marked branch by its effective edge and apply (3) with the first mark as singleton target. The first mark retains its triple after this edge addition. By (2) the wired minus free difference for the two-mark query, times the positive $1+\rho$ of the augmented first branch, is
+
 $$
 A_2 B_1+B_2 A_1-\frac{1+\kappa}{\kappa}t_1t_2.
 $$
+
 The first two terms sum to at least $2t_1t_2/\kappa$ by (1) and the arithmetic-geometric mean inequality. Hence the difference is nonnegative.
 
 ### A four-vertex bag
@@ -155,18 +183,22 @@ For (ii) a query touching the root follows from (2). Otherwise both endpoints of
 At root $01$ with third vertex $2$, gather branches and edges separately at $02$ and $12$, leaving their union in series through $2$. For (i) use Lemma 1 with adjacent input for the branch holding the mark, replacing the other by an effective edge. A mark at $2$ can be treated as an input endpoint. For (ii) a query touching the root follows from (2). A query contained in one branch sees only a one-vertex attachment before wiring and an extra effective edge across its port after wiring. Hence (ii) for that branch suffices.
 
 For clarity, take the remaining case of a mark strictly inside each branch. Before wiring, the two branch laws are independent because gluing at one vertex removes exactly one component. In branch $i$ let $W_i$ denote that its two poles link, $Y_i$ that its mark reaches $2$, and write
+
 $$
 p_i=\Pr(W_i),\quad h_i=\Pr(Y_i),\quad l_i=\Pr(W_iY_i),\quad
 b_i=\Pr(\text{mark reaches the outer pole but not }2).
 $$
+
 Then $0\le\kappa(l_i-p_ih_i)\le b_i$. For the lower bound, in the earlier normalization $E-\rho a\ge E-\rho H\ge0$ where $a$ is the separated mass reaching $2$. For the upper bound, wiring tilts the free weights by $1-\kappa W_i$ up to normalization and adds precisely the event of probability $b_i$ to $Y_i$. Thus (2) gives the stated upper bound.
 
 Now $W=W_1W_2$ is the outer link and $Y=Y_1Y_2$ the mutual connection before wiring. Consequently
+
 $$
 \kappa\thinspace \mathrm{Cov}(W,Y)
 =\kappa(l_1-p_1h_1)l_2+\kappa p_1h_1(l_2-p_2h_2)
 \le b_1l_2+l_1 b_2.
 $$
+
 The two terms on the right count disjoint events in which wiring makes a new connection. Since the wired law tilts by $1-\kappa W$ and a new connection requires $W=0$, the gain offsets the covariance term. This proves (ii).
 
 ### Why these pieces suffice
@@ -197,10 +229,12 @@ The edge choice does not depend on the list of queries. This proves Lemma 2.
 **Induction.** Remove loops and combine parallel edges. With no edges all tests are deterministic. Otherwise condition on an edge from Lemma 2. The conditional graphs are the deletion and the contraction, with query endpoints mapped to their images. These have fewer edges. Let $s,t$ be the two conditional mean vectors, $s\le t$, and $\lambda$ the open probability.
 
 Write $M_f(p)$ for the independent Bernoulli expectation at means $p$. This multilinear polynomial has zero pure second derivatives, and its mixed derivatives are averages of the nonnegative mixed differences of $f$. It is therefore convex on the segment from $s$ to $t$, since the direction is coordinatewise nonnegative. By induction,
+
 $$
 \mathbb E f(X)\ge(1-\lambda)M_f(s)+\lambda M_f(t)
 \ge M_f((1-\lambda)s+\lambda t).
 $$
+
 This proves Theorem 1. Products of successes and products of failures are supermodular, giving the stated consequences. This order comparison alone is not a claim of full positive association.
 
 ## The extra edge: proof of Theorem 2
@@ -212,10 +246,12 @@ First consider a list of queries all sharing a vertex $o$, on an arbitrary finit
 Now add one allowed edge. In the closed case the comparison holds by the hypothesis on the base graph. In the open case contraction makes the image of the edge a common endpoint of all retained queries, so the preceding argument applies. The cited lemma again orders every conditional mean. Apply the same convexity argument and repeat for the remaining edges.
 
 For just two tests, add a cross edge, say $ac$, of activity $s$. Write $Z_i,C_i,p_i,h_i$ for partition sums (excluding the factor $s$), covariances and the two means, for $i=0,1$ corresponding to deletion and contraction. Direct expansion gives
+
 $$
 D(s)=Z_0^2 C_0+s Z_0 Z_1
 \big[C_0+C_1+(p_1-p_0)(h_1-h_0)\big]+s^2Z_1^2 C_1.
 $$
+
 If the old graph satisfies the two-test inequality all three coefficients are nonnegative. Iterate in any order, taking the distinguished edge last. This closes, for example, a chain by any or all of the four edges between the two designated end pairs. It does not license a chord between arbitrary unmarked vertices.
 
 **Search consequence.** Under the same external lemma, a counterexample to the two-test conjecture minimal in edge count cannot contain any of the four cross edges. In fact deleting such an edge from a counterexample must leave another counterexample with unchanged remaining weights, by contraposition of the quadratic argument. No admissibility hypothesis is needed for this reduction.
