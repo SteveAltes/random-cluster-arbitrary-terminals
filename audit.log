@@ -1,0 +1,9 @@
+(2, 3) F MATCH
+(2, 3) G MATCH
+(2, 3) -U MATCH
+(2, 3) det MATCH
+(0, 2) F MATCH
+(0, 2) G MATCH
+(0, 2) -U MATCH
+(0, 2) det MATCH
+PASS: all eight coefficient tables match the recorded integer calculation

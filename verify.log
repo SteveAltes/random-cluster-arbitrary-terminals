@@ -1,0 +1,11 @@
+(2, 3) F 3955 positive, 0 negative, sha256 02e41b3d6b6ada2084b8a6f292891dfdc44a75d098ce3eb4fb3502c92841e3a6
+(2, 3) G 3955 positive, 0 negative, sha256 aa21105793d58044c7a024308dd981fa716a4a8a422c0e0673cee73a5f41111d
+(2, 3) -U 1785 positive, 0 negative, sha256 eef06a88e4cefde45a42bcaa7a9fd632ebdfd4e9dc51634c75d54a30a9e31995
+(2, 3) det 74032 positive, 0 negative, sha256 014bee818d2b0ce938bf2e438671381112770e617877f1c1201f28072d4297b3
+(0, 2) F 1286 positive, 0 negative, sha256 4acfb192969cce5951d4b15b61a14dc8bb1a10dab43a3acd934b744919704642
+(0, 2) G 5527 positive, 0 negative, sha256 d421d49c07af5f221c857424e36aa82f2fdb0399867e90b07d278d40d9a04f7b
+(0, 2) -U 1713 positive, 0 negative, sha256 16742dc4efd6fa76e0640b66926592cb9560c42b2c3dfab27c2803a181f48987
+(0, 2) det 41174 positive, 0 negative, sha256 8c560c4108ba767b54048900216d53349d5240c407ad94399d18ccd838958d48
+Eight transformed polynomials: 133427 positive coefficients in total
+Opposite-port residual: 60 positive, 0 negative
+PASS

@@ -1,0 +1,13 @@
+chain 1/97 subsets 65536 pair tests 378 shortcut triples 0 leaf comparisons 28
+shortcut 1/97 subsets 131072 pair tests 378 shortcut triples 30 leaf comparisons 0
+fork 1/97 subsets 262144 pair tests 630 shortcut triples 0 leaf comparisons 36
+mixed 1/97 subsets 32768 pair tests 630 shortcut triples 0 leaf comparisons 36
+chain 2/5 subsets 65536 pair tests 378 shortcut triples 0 leaf comparisons 28
+shortcut 2/5 subsets 131072 pair tests 378 shortcut triples 30 leaf comparisons 0
+fork 2/5 subsets 262144 pair tests 630 shortcut triples 0 leaf comparisons 36
+mixed 2/5 subsets 32768 pair tests 630 shortcut triples 0 leaf comparisons 36
+chain 96/97 subsets 65536 pair tests 378 shortcut triples 0 leaf comparisons 28
+shortcut 96/97 subsets 131072 pair tests 378 shortcut triples 30 leaf comparisons 0
+fork 96/97 subsets 262144 pair tests 630 shortcut triples 0 leaf comparisons 36
+mixed 96/97 subsets 32768 pair tests 630 shortcut triples 0 leaf comparisons 36
+PASS
